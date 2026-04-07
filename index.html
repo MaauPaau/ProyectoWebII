@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotización Gamer - Web II</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">    
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+
+   
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark d-lg-none border-bottom border-secondary px-3">
+    <span class="navbar-brand fuente-gamer fs-3 color-verde"><i class="fas fa-gamepad"></i> NVIDIA ERP</span>
+    <button class="navbar-toggler borde-verde" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+</nav>
+
+<div class="container-fluid">
+    <div class="row">
+        <nav id="menuLateral" class="col-lg-2 d-lg-block sidebar offcanvas-lg offcanvas-start bg-dark text-white">
+            <div class="offcanvas-header d-lg-none border-bottom border-secondary">
+                <h5 class="offcanvas-title fuente-gamer fs-3 color-verde">MENÚ GAMER</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#menuLateral"></button>
+            </div>
+            <div class="offcanvas-body d-flex flex-column p-3">
+                <h4 class="fuente-gamer color-verde mb-4 d-none d-lg-block mt-3 text-center fs-2"><i class="fas fa-gamepad"></i> NVIDIA ERP</h4>
+                <ul class="nav flex-column mb-auto">
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-home me-2"></i> Inicio</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-users me-2"></i> Clientes</a></li>
+                    <hr class="text-secondary">
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-laptop me-2"></i> Inventario Laptops</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link active"><i class="fas fa-file-invoice-dollar me-2"></i> Cotizaciones</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-microchip me-2"></i> Componentes</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="col-lg-10 ms-sm-auto px-4 py-4">
+            
+            <div class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-3 mb-4">
+                <h1 class="fuente-gamer fs-2 text-white m-0">COTIZACIONES HARDWARE</h1>
+                <button class="btn btn-sm bg-verde"><i class="fas fa-plus"></i> Nueva Cotización</button>
+            </div>
+
+            <div class="card bg-dark text-light border-secondary mb-4 shadow">
+                <div class="card-header border-secondary d-flex justify-content-between align-items-center">
+                    <h5 class="m-0 fuente-gamer fs-4 color-verde">DETALLES DE LA COTIZACIÓN #RTX-0994</h5>
+                    <span class="badge bg-secondary">Versión 1.0</span>
+                </div>
+                
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-7 mb-3">
+                            <h5 class="text-white">Cliente: <span class="color-verde">LAN CENTER "NEXUS E-SPORTS"</span> <i class="fas fa-star text-warning fs-6"></i></h5>
+                            <p class="mb-1 text-secondary"><strong>Contacto:</strong> Admin. Carlos 'Faker' Rojas</p>
+                            <p class="mb-1 text-secondary"><strong>Dirección:</strong> Av. Principal #123, Zona Centro</p>
+                            <p class="mb-1 text-secondary"><strong>Fecha Emisión:</strong> 15/10/2025</p>
+                            <p class="mb-1 text-secondary"><strong>Vendedor:</strong> Usuario Web II</p>
+                            
+                            <div class="mt-3 w-75 p-2 borde-verde rounded" style="background-color: #111;">
+                                <label class="small text-light mb-1 d-block">Probabilidad de Éxito (Alta - 90%)</label>
+                                <div class="progress" style="height: 10px; background-color: #333;">
+                                    <div class="progress-bar bg-verde" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-5">
+                            <div class="p-3 mb-3 text-center rounded borde-verde" style="background-color: rgba(118, 185, 0, 0.1);">
+                                <i class="fas fa-clock fs-3 color-verde mb-2"></i>
+                                <h5 class="color-verde m-0">EN ESPERA DE DEPÓSITO</h5>
+                                <small class="text-secondary d-block mt-2">Moneda: USD ($) | Tipo de Cambio: 6.96 Bs</small>
+                            </div>
+
+                            <div class="row g-2">
+                                <div class="col-6"><button class="btn btn-sm btn-outline-light w-100"><i class="fas fa-print"></i> Imprimir</button></div>
+                                <div class="col-6"><button class="btn btn-sm btn-outline-info w-100"><i class="fas fa-envelope"></i> Enviar</button></div>
+                                <div class="col-12"><button class="btn btn-sm btn-gamer w-100"><i class="fas fa-edit"></i> Modificar Equipos</button></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table-responsive border-top border-secondary">
+                    <table class="table table-dark table-hover mb-0 align-middle text-light">
+                        <thead class="border-secondary">
+                            <tr>
+                                <th class="text-center">N°</th>
+                                <th class="text-center">CANT.</th>
+                                <th class="ancho-minimo">DESCRIPCIÓN DE LA LAPTOP GAMER</th>
+                                <th class="text-end">P.U. ($)</th>
+                                <th class="text-end">SUBTOTAL ($)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-center text-secondary">1</td>
+                                <td class="text-center">
+                                    <div class="fs-5 fw-bold">2</div>
+                                    <table class="subtabla">
+                                        <tr><td>Stock</td><td>5</td></tr>
+                                        <tr><td class="color-verde">Saldo</td><td class="color-verde">3</td></tr>
+                                    </table>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=150" class="img-producto me-3" alt="Laptop">
+                                        <div>
+                                            <h6 class="mb-1 color-verde fw-bold">ASUS ROG Strix SCAR 18 (G834)</h6>
+                                            <small class="text-secondary">
+                                                <strong>GPU:</strong> NVIDIA RTX 4090 16GB VRAM<br>
+                                                <strong>CPU:</strong> Intel Core i9-14900HX<br>
+                                                <strong>RAM:</strong> 64GB DDR5 5600MHz | <strong>SSD:</strong> 2TB Gen4<br>
+                                                Pantalla ROG Nebula Display 18" 240Hz.
+                                            </small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-end">3,999.00</td>
+                                <td class="text-end fw-bold">7,998.00</td>
+                            </tr>
+
+                            <tr>
+                                <td class="text-center text-secondary">2</td>
+                                <td class="text-center">
+                                    <div class="fs-5 fw-bold">1</div>
+                                    <table class="subtabla">
+                                        <tr><td>Stock</td><td>2</td></tr>
+                                        <tr><td class="color-verde">Saldo</td><td class="color-verde">1</td></tr>
+                                    </table>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=150" class="img-producto me-3" alt="Laptop">
+                                        <div>
+                                            <h6 class="mb-1 color-verde fw-bold">Alienware m18 R2</h6>
+                                            <small class="text-secondary">
+                                                <strong>GPU:</strong> NVIDIA RTX 4080 12GB VRAM<br>
+                                                <strong>CPU:</strong> Intel Core i9-14900HX<br>
+                                                <strong>RAM:</strong> 32GB DDR5 | <strong>SSD:</strong> 1TB<br>
+                                                Teclado mecánico CherryMX integrado.
+                                            </small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-end">2,899.00</td>
+                                <td class="text-end fw-bold">2,899.00</td>
+                            </tr>
+
+                            <tr>
+                                <td class="text-center text-secondary">3</td>
+                                <td class="text-center">
+                                    <div class="fs-5 fw-bold">3</div>
+                                    <table class="subtabla">
+                                        <tr><td>Stock</td><td>10</td></tr>
+                                        <tr><td class="color-verde">Saldo</td><td class="color-verde">7</td></tr>
+                                    </table>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=150" class="img-producto me-3" alt="Laptop">
+                                        <div>
+                                            <h6 class="mb-1 color-verde fw-bold">MSI Titan 18 HX A14V</h6>
+                                            <small class="text-secondary">
+                                                <strong>GPU:</strong> NVIDIA RTX 4090 16GB VRAM<br>
+                                                <strong>CPU:</strong> Intel Core i9-14900HX<br>
+                                                <strong>RAM:</strong> 128GB DDR5 | <strong>SSD:</strong> 4TB NVMe<br>
+                                                Touchpad háptico RGB y pantalla MiniLED 4K.
+                                            </small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-end">4,999.00</td>
+                                <td class="text-end fw-bold">14,997.00</td>
+                            </tr>
+
+                            <tr>
+                                <td class="text-center text-secondary">4</td>
+                                <td class="text-center">
+                                    <div class="fs-5 fw-bold">1</div>
+                                    <table class="subtabla">
+                                        <tr><td>Stock</td><td>4</td></tr>
+                                        <tr><td class="color-verde">Saldo</td><td class="color-verde">3</td></tr>
+                                    </table>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=150" class="img-producto me-3" alt="Laptop">
+                                        <div>
+                                            <h6 class="mb-1 color-verde fw-bold">Razer Blade 16 (2024)</h6>
+                                            <small class="text-secondary">
+                                                <strong>GPU:</strong> NVIDIA RTX 4080 12GB VRAM<br>
+                                                <strong>CPU:</strong> Intel Core i9-14900HX<br>
+                                                <strong>RAM:</strong> 32GB DDR5 | <strong>SSD:</strong> 1TB<br>
+                                                Pantalla OLED Dual Mode (4K 120Hz / FHD 240Hz).
+                                            </small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-end">3,599.00</td>
+                                <td class="text-end fw-bold">3,599.00</td>
+                            </tr>
+
+                            <tr>
+                                <td class="text-center text-secondary">5</td>
+                                <td class="text-center">
+                                    <div class="fs-5 fw-bold">4</div>
+                                    <table class="subtabla">
+                                        <tr><td>Stock</td><td>12</td></tr>
+                                        <tr><td class="color-verde">Saldo</td><td class="color-verde">8</td></tr>
+                                    </table>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=150" class="img-producto me-3" alt="Laptop">
+                                        <div>
+                                            <h6 class="mb-1 color-verde fw-bold">Lenovo Legion Pro 7i Gen 9</h6>
+                                            <small class="text-secondary">
+                                                <strong>GPU:</strong> NVIDIA RTX 4070 8GB VRAM<br>
+                                                <strong>CPU:</strong> Intel Core i9-14900HX<br>
+                                                <strong>RAM:</strong> 32GB DDR5 | <strong>SSD:</strong> 1TB<br>
+                                                Refrigeración ColdFront 5.0.
+                                            </small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-end">2,199.00</td>
+                                <td class="text-end fw-bold">8,796.00</td>
+                            </tr>
+
+                            <tr>
+                                <td class="text-center text-secondary">6</td>
+                                <td class="text-center">
+                                    <div class="fs-5 fw-bold">2</div>
+                                    <table class="subtabla">
+                                        <tr><td>Stock</td><td>6</td></tr>
+                                        <tr><td class="color-verde">Saldo</td><td class="color-verde">4</td></tr>
+                                    </table>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=150" class="img-producto me-3" alt="Laptop">
+                                        <div>
+                                            <h6 class="mb-1 color-verde fw-bold">Acer Predator Helios 18</h6>
+                                            <small class="text-secondary">
+                                                <strong>GPU:</strong> NVIDIA RTX 4080 12GB VRAM<br>
+                                                <strong>CPU:</strong> Intel Core i9-14900HX<br>
+                                                <strong>RAM:</strong> 32GB DDR5 | <strong>SSD:</strong> 2TB<br>
+                                                Tecnología Mini LED con HDR1000.
+                                            </small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-end">2,999.00</td>
+                                <td class="text-end fw-bold">5,998.00</td>
+                            </tr>
+
+                            <tr>
+                                <td class="text-center text-secondary">7</td>
+                                <td class="text-center">
+                                    <div class="fs-5 fw-bold">1</div>
+                                    <table class="subtabla">
+                                        <tr><td>Stock</td><td>5</td></tr>
+                                        <tr><td class="color-verde">Saldo</td><td class="color-verde">4</td></tr>
+                                    </table>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=150" class="img-producto me-3" alt="Laptop">
+                                        <div>
+                                            <h6 class="mb-1 color-verde fw-bold">HP OMEN Transcend 16</h6>
+                                            <small class="text-secondary">
+                                                <strong>GPU:</strong> NVIDIA RTX 4070 8GB VRAM<br>
+                                                <strong>CPU:</strong> Intel Core Ultra 9 185H<br>
+                                                <strong>RAM:</strong> 32GB LPDDR5x | <strong>SSD:</strong> 1TB<br>
+                                                Chasis ultraligero de magnesio.
+                                            </small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-end">1,899.00</td>
+                                <td class="text-end fw-bold">1,899.00</td>
+                            </tr>
+
+                            <tr>
+                                <td class="text-center text-secondary">8</td>
+                                <td class="text-center">
+                                    <div class="fs-5 fw-bold">2</div>
+                                    <table class="subtabla">
+                                        <tr><td>Stock</td><td>3</td></tr>
+                                        <tr><td class="color-verde">Saldo</td><td class="color-verde">1</td></tr>
+                                    </table>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=150" class="img-producto me-3" alt="Laptop">
+                                        <div>
+                                            <h6 class="mb-1 color-verde fw-bold">Gigabyte AORUS 17X (2024)</h6>
+                                            <small class="text-secondary">
+                                                <strong>GPU:</strong> NVIDIA RTX 4090 16GB VRAM<br>
+                                                <strong>CPU:</strong> Intel Core i9-14900HX<br>
+                                                <strong>RAM:</strong> 32GB DDR5 | <strong>SSD:</strong> 2TB<br>
+                                                Sistema de refrigeración WINDFORCE Infinity.
+                                            </small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-end">3,699.00</td>
+                                <td class="text-end fw-bold">7,398.00</td>
+                            </tr>
+
+                            <tr>
+                                <td class="text-center text-secondary">9</td>
+                                <td class="text-center">
+                                    <div class="fs-5 fw-bold">5</div>
+                                    <table class="subtabla">
+                                        <tr><td>Stock</td><td>15</td></tr>
+                                        <tr><td class="color-verde">Saldo</td><td class="color-verde">10</td></tr>
+                                    </table>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=150" class="img-producto me-3" alt="Laptop">
+                                        <div>
+                                            <h6 class="mb-1 color-verde fw-bold">ASUS TUF Gaming A15</h6>
+                                            <small class="text-secondary">
+                                                <strong>GPU:</strong> NVIDIA RTX 4060 8GB VRAM<br>
+                                                <strong>CPU:</strong> AMD Ryzen 9 8945H<br>
+                                                <strong>RAM:</strong> 16GB DDR5 | <strong>SSD:</strong> 1TB<br>
+                                                Certificación de grado militar MIL-STD-810H.
+                                            </small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-end">1,299.00</td>
+                                <td class="text-end fw-bold">6,495.00</td>
+                            </tr>
+
+                            <tr>
+                                <td class="text-center text-secondary">10</td>
+                                <td class="text-center">
+                                    <div class="fs-5 fw-bold">2</div>
+                                    <table class="subtabla">
+                                        <tr><td>Stock</td><td>5</td></tr>
+                                        <tr><td class="color-verde">Saldo</td><td class="color-verde">3</td></tr>
+                                    </table>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=150" class="img-producto me-3" alt="Laptop">
+                                        <div>
+                                            <h6 class="mb-1 color-verde fw-bold">MSI Stealth 14 Studio</h6>
+                                            <small class="text-secondary">
+                                                <strong>GPU:</strong> NVIDIA RTX 4060 8GB VRAM<br>
+                                                <strong>CPU:</strong> Intel Core i7-13700H<br>
+                                                <strong>RAM:</strong> 16GB DDR5 | <strong>SSD:</strong> 1TB<br>
+                                                Formato ultradelgado, 1.7kg de peso.
+                                            </small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-end">1,599.00</td>
+                                <td class="text-end fw-bold">3,198.00</td>
+                            </tr>
+
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="3" class="border-0"></td>
+                                <td class="text-end text-secondary fw-bold pt-3">SUBTOTAL</td>
+                                <td class="text-end fw-bold pt-3 fs-5">63,276.00 $</td>
+                            </tr>
+                            <tr>
+                                <td colspan="3" class="border-0"></td>
+                                <td class="text-end color-verde fuente-gamer fs-3 border-top border-secondary pt-2">TOTAL A PAGAR:</td>
+                                <td class="text-end color-verde fuente-gamer fs-3 border-top border-secondary pt-2">63,276.00 $</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card bg-dark text-secondary border-secondary">
+                <div class="card-header border-secondary d-flex align-items-center">
+                    <i class="fas fa-shield-alt color-verde me-2 fs-5"></i>
+                    <h5 class="m-0 text-white">Términos de Garantía y Venta</h5>
+                </div>
+                <div class="card-body row" style="font-size: 0.9rem;">
+                    <div class="col-md-6 mb-2">
+                        <p class="mb-1"><strong class="text-light">Forma de Pago:</strong> Transferencia Bancaria o USDT.</p>
+                        <p class="mb-1"><strong class="text-light">Validez:</strong> 15 Días calendario.</p>
+                        <p class="mb-0"><strong class="text-light">Entrega:</strong> Inmediata en sucursales a nivel nacional.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <p class="mb-1"><strong class="text-light">Garantía Hardware:</strong> 12 meses (Defectos de fábrica en GPU/CPU/Motherboard).</p>
+                        <p class="mb-0"><strong class="text-light">Impuestos:</strong> Factura de Ley incluida en el precio final.</p>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
